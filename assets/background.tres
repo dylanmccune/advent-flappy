@@ -1,0 +1,47 @@
+[gd_resource type="TileSet" format=3 uid="uid://hlwhklvsuqxv"]
+
+[ext_resource type="Texture2D" uid="uid://d4n0r33nokxej" path="res://icon.svg" id="1_g02y8"]
+[ext_resource type="Texture2D" uid="uid://dll5axfwsgugo" path="res://assets/aseprite/sky.png" id="2_mqari"]
+[ext_resource type="Texture2D" uid="uid://13mm1nk0glxg" path="res://assets/aseprite/buildings.png" id="3_btxti"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_70d11"]
+texture = ExtResource("1_g02y8")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sugp2"]
+texture = ExtResource("2_mqari")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+1:1/0 = 0
+0:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:3/0 = 0
+3:2/0 = 0
+2:3/0 = 0
+1:3/0 = 0
+0:3/0 = 0
+2:1/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+3:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jyhfs"]
+texture = ExtResource("3_btxti")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/1 = SubResource("TileSetAtlasSource_sugp2")
+sources/0 = SubResource("TileSetAtlasSource_70d11")
+sources/3 = SubResource("TileSetAtlasSource_jyhfs")
