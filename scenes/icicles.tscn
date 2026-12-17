@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://b285v8ogb2ru7" path="res://assets/aseprite/icicle.png" id="2_nj241"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h5a1j"]
-size = Vector2(64, 400)
+size = Vector2(14, 396)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nj241"]
 size = Vector2(10, 200)
@@ -15,7 +15,7 @@ script = ExtResource("1_nj241")
 [node name="TopIcicle" type="StaticBody2D" parent="." unique_id=298776067]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="TopIcicle" unique_id=1994090418]
-position = Vector2(0, -310)
+position = Vector2(-6, -310)
 shape = SubResource("RectangleShape2D_h5a1j")
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=1847544508]
@@ -26,7 +26,7 @@ flip_v = true
 [node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1294029238]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=248986560]
-position = Vector2(0, 310)
+position = Vector2(-7, 310)
 shape = SubResource("RectangleShape2D_h5a1j")
 
 [node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=2031967911]

@@ -52,6 +52,7 @@ func spawn_icicles(x: float) -> void:
 func _on_scored() -> void:
 	score += 1
 	score_label.text = str(score)
+	player.SPEED = player.SPEED + 20
 
 func _on_player_died() -> void:
 	game_over = true

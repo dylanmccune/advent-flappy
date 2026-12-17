@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 signal died
 
-const SPEED = 250.0
+var SPEED = 250.0
 const GRAVITY = 1500
 const FLAP_STRENGTH = -400.0
 
