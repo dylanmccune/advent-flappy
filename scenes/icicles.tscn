@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://pcuujvaoic4d"]
 
-[ext_resource type="Texture2D" uid="uid://d4n0r33nokxej" path="res://icon.svg" id="1_b3tem"]
 [ext_resource type="Script" uid="uid://c11cevb8fqbgq" path="res://scenes/icicles.gd" id="1_nj241"]
+[ext_resource type="Texture2D" uid="uid://b285v8ogb2ru7" path="res://assets/aseprite/icicle.png" id="2_nj241"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_h5a1j"]
 size = Vector2(64, 400)
@@ -20,8 +20,8 @@ shape = SubResource("RectangleShape2D_h5a1j")
 
 [node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=1847544508]
 position = Vector2(0, -310)
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_b3tem")
+texture = ExtResource("2_nj241")
+flip_v = true
 
 [node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1294029238]
 
@@ -31,8 +31,7 @@ shape = SubResource("RectangleShape2D_h5a1j")
 
 [node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=2031967911]
 position = Vector2(0, 310)
-scale = Vector2(0.5, 3.125)
-texture = ExtResource("1_b3tem")
+texture = ExtResource("2_nj241")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=228051452]
 
